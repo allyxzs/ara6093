@@ -1,0 +1,10 @@
+name: ara6093
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Walking & Cycling Mobility Chronicler — Diary of urban rides and walks (ARA 6093, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6093:
+    main: src/main.cr
